@@ -1,0 +1,16 @@
+# Reading the sign of a drifting phase
+
+A weak qubit train reveals its drift direction through a Poisson number of Cauchy spectral samples. Immediate adaptive measurements need a diverging factor more slots when excitation is rare within a coherence interval.
+
+The phase path is hidden and the pure qubit train is supplied. A laboratory phase reference is allowed. The coherence length diverges and the excitation per coherence length tends to zero. The result leaves the regime of a finite positive excitation per coherence interval open.
+
+## Questions
+
+- [Why is the optimal experiment a Poisson number of Cauchy samples?](science/spectrum.md) Replace gaps at a controlled cost and show that a common Fourier basis attains the limiting decision probability.
+- [Why does immediate readout need more slots?](science/immediate.md) Bound the phase prediction for every adaptive detector and give an equatorial measurement that attains the order.
+- [Which experiments or analytic limits are checked?](verification/README.md)
+- [How does this differ from earlier results?](references/related-work.md)
+- [Where are the primary sources?](references/bibliography.md)
+- [Which prerequisites lead to the proof?](learning/README.md) The 30 milestones are ordered by dependency.
+- [How do the textbook definitions translate?](learning/bridge.md)
+- [Where should I start?](README.md)
