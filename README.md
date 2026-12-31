@@ -45,11 +45,21 @@ Use Python 3.11 through 3.13 with the pinned NumPy release, or an existing compa
 ```bash
 python3 -m pip install -r verification/requirements.txt
 python3 verification/check.py
+python3 verification/check_quartets.py
 ```
 
 A finite path enumeration tests the sign of the coherence and a separate grid calculation
 approaches the one-sample Cauchy distance. See the [verification guide](verification/README.md)
 for the expected results and scope.
+
+## What if the two sources have the same spectrum?
+
+For a separate pair of phase laws with identical first harmonics, the weak pure
+qubits first distinguish the laws in a two-excitation sector. At fixed error the
+optimal joint cost is of order μ⁻² slots, versus μ⁻⁴ for immediate adaptive readout.
+The [run bounds](science/quartets.md) control rare measurement outcomes.
+[Quantum-Phase-Noise-Readout](https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout)
+constructs the two quartet tests.
 
 ## Purpose and contact
 

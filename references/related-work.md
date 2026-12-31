@@ -17,3 +17,11 @@ counts nonlocal resources for independent telescope modes. [Quantum Counting Tim
 considers asymmetry in count records. Here all direct excitation counts are independent
 of the sign. Timing the counts more precisely cannot substitute for observing temporal
 coherence.
+
+## Distinguishing matched spectra near vacuum
+
+The [phase-path expansion](https://github.com/GoGoKo699/Quantum-Phase-Noise-Readout/blob/d781a35517c71dff35def3ba9cc77ea4719cff81/science/score.md)
+locates the first informative pair of strings. The [new bounds](../science/quartets.md)
+require a separate argument because the one-site state approaches a pure state.
+The quartet experiment uses fixed reset probability and matched first harmonics.
+The signed drift limit has neither assumption.
