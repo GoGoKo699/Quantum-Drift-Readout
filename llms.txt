@@ -8,6 +8,8 @@ The phase path is hidden and the pure qubit train is supplied. A laboratory phas
 
 - [Why is the optimal experiment a Poisson number of Cauchy samples?](science/spectrum.md) Replace gaps at a controlled cost and show that a common Fourier basis attains the limiting decision probability.
 - [Why does immediate readout need more slots?](science/immediate.md) Bound the phase prediction for every adaptive detector and give an equatorial measurement that attains the order.
+- [What if only the second harmonic differs for weak pure qubits?](science/quartets.md) The optimal slot orders follow from a run bound for joint and adaptive measurements.
+
 - [Which experiments or analytic limits are checked?](verification/README.md)
 - [How does this differ from earlier results?](references/related-work.md)
 - [Where are the primary sources?](references/bibliography.md)

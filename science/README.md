@@ -20,3 +20,7 @@ interval open.
 
 [Worked example](../learning/bridge.md) · [Earlier work](../references/README.md) ·
 [Finite checks](../verification/README.md) · [Overview](../README.md)
+
+## What if the two sources have the same spectrum?
+
+For the [matched-spectrum experiment](quartets.md), fix the reset probability at 3/4. The one-excitation state carries no signal. Revealing reset times bounds how fast even rare informative outcomes can accumulate.

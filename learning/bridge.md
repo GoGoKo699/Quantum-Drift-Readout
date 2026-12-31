@@ -33,3 +33,12 @@ measurement performs the same kind of interference while resolving a shift that 
 with $`\gamma`$.
 
 [Learning map](README.md) · [Full argument](../science/spectrum.md) · [Earlier work](../references/README.md)
+
+## What if the two sources have the same spectrum?
+
+Use Watrous §2.3.1 on a single outcome effect with diagonal entries u,v.
+Positivity bounds the squared off-diagonal entry by uv. Dividing its squared
+phase amplitude μ(1−μ)uv by (1−μ)u+μv leaves at most μv. Summing over outcomes
+gives μ, even if one outcome is nearly dark. Compare this local bound with
+the [four-modulation argument](../science/quartets.md). Section 3.1.1 then
+converts the trace distance bound on independent runs to a bound on success.

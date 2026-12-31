@@ -201,4 +201,6 @@ of excitation to reset rate.
 
 Prerequisites — M23, M27, M29 · [The adaptive one-site bound](../science/immediate.md)
 
+Use M05 and M27 to check why matching the first harmonic removes every single-excitation signal. In the [new experiment](../science/quartets.md), count the pairs of excitations between resets and explain the resulting sample lower bound.
+
 [Proof route](../science/README.md) · [Main page](../README.md)
